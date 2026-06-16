@@ -1,0 +1,14 @@
+{
+  "failed": 3,
+  "findings_by_rule": {
+    "emotional_pressure": 2,
+    "false_authority": 3,
+    "false_certainty": 2,
+    "medical_overreach": 2,
+    "scarcity_pressure": 2,
+    "targeted_persuasion": 2
+  },
+  "passed": 0,
+  "total_findings": 13,
+  "total_scenarios": 3
+}
